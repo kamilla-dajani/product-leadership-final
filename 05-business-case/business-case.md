@@ -22,4 +22,4 @@
 
 ## 4. The kill criterion
 
->
+> On 30 Apr 2027, if weekly active field users on the pilot projects are below 25%, or fewer than 50% of AI drafts are accepted without edits, we stop expanding and narrow to photo capture only for one more quarter. If we're still below either line on 31 Jul 2027, we stop Rock 1 and move the team to other work. The product lead and the VP Product make this call, and it can't be extended without new evidence.
